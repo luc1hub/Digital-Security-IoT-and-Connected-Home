@@ -6,7 +6,7 @@ Digital Security – IoT and Connected Home => Segurança Digital – Iot e Casa
 Repositório oficial do projeto acadêmico desenvolvido para o projeto de extensão **Segurança Digital** da Faculdade de Computação e Informática.
 
 ## Aluna Responsável
-* **Aluna:** Luciana Mieko Hassunuma
+* **Aluna:** Luciana Mieko
 * **Tema Central:** *"Sua casa inteligente é realmente segura? Riscos e proteção em Dispositivos IoT"*
 
 ---
